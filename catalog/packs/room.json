@@ -1,0 +1,23 @@
+{
+  "id": "room",
+  "author": "midnightops94",
+  "status": "listed",
+  "categories": [
+    "effects"
+  ],
+  "description": "Warm small-room reverb with close and room mic positions, low cut, and pre-delay.",
+  "repository": "https://github.com/midnightops94/open-field-midnight94",
+  "commit": "e27935470772a0399606b29e661d8e97c3789335",
+  "path": "packs/room.pack",
+  "sha256": "97326901a510ecb005f770a492b0c16770873b5379adf87994a429f8488338b2",
+  "bytes": 458316,
+  "version": 22,
+  "firmware": "1.7.3",
+  "places": 0,
+  "needs": [],
+  "level": 10,
+  "folders": [],
+  "changes": {
+    "path": "changes/room.json"
+  }
+}

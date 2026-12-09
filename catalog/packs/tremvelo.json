@@ -1,0 +1,23 @@
+{
+  "id": "tremvelo",
+  "author": "midnightops94",
+  "status": "listed",
+  "categories": [
+    "effects"
+  ],
+  "description": "Standard and harmonic tremolo with adjustable stereo movement and swing.",
+  "repository": "https://github.com/midnightops94/open-field-midnight94",
+  "commit": "e27935470772a0399606b29e661d8e97c3789335",
+  "path": "packs/tremvelo.pack",
+  "sha256": "40c147dcc624288b8a22db264b3ed8266d3e2da265af52f460a06945e5d167d4",
+  "bytes": 276125,
+  "version": 9,
+  "firmware": "1.7.3",
+  "places": 0,
+  "needs": [],
+  "level": 10,
+  "folders": [],
+  "changes": {
+    "path": "changes/tremvelo.json"
+  }
+}
