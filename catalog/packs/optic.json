@@ -8,7 +8,7 @@
   "description": "Tape-colored sampler with Choir, C5 Grand, Felt Upright, Spanish Nylon and Wurlitzer EP200.",
   "repository": "https://github.com/midnightops94/open-field-midnight94",
   "path": "packs/optic.pack",
-  "version": 30,
+  "version": 31,
   "firmware": "1.7.3",
   "needs": [],
   "folders": [
@@ -84,9 +84,9 @@
     "sha256": "0b8b4de5b38b15a67d73dfc920885d05fadcb2f55e0c49cdbf3637657d38e894",
     "bytes": 17685
   },
-  "commit": "bbf0165f272102afadd2bba60c009dec574122c4",
+  "commit": "82473b92de8d793da9d3c2422bcfef652645655e",
   "bytes": 162654,
-  "sha256": "44e28b015c4bb3e6a25526f244e31716e2aa56b2d577252dfe3ed3d0a2ead9ab",
+  "sha256": "f5676b04df55aeaf9617a3f9daee141adbf7e8395794932ad0f779c79c5d5064",
   "places": 0,
   "level": 10,
   "changes": {
